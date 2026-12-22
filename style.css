@@ -1,0 +1,359 @@
+:root {
+    --container-size:1035px;
+    --bg-color:white;
+    --font-color:rgb(119,119,119);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Georgia, '游明朝', YuMincho, 'Hiragino Mincho ProN', Meiryo, serif;
+    color: var(--font-color);
+    line-height: 1.8;
+    margin: 60px 40px;
+    font-size: 18px;
+}
+img {
+    width: 100%;
+    height: 100%;
+}
+a {
+    text-decoration: none;
+     color: #aaa;
+}
+li {
+    list-style: none;
+}
+h2 {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    color: #333;
+
+}
+p {
+    font-size: 93%;
+}
+.container {
+    max-width:var(--container-size);
+    margin-left: auto;
+    margin-right: auto;
+    height: 100%;
+}
+
+.site-title a {
+    color: #111;
+    font-size: 36px;
+}
+
+.menus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 70px;
+}
+.header-nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    list-style: none;
+    width: 100%;
+}
+@media (max-width: 786px) {
+    .header-menu , .search-icon{
+        display: none;
+    }
+    
+}
+
+.header-nav a {
+    padding-right: 16px;
+}
+.header-nav a:hover {
+    color: rgb(241, 198, 60);
+}
+
+/* ハンバーガーメニュー */
+.hamburger {
+    position: relative;
+    z-index: 1100;
+    width: 30px;
+    height: 18px;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+.hamburger span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #111;
+    transition: all 0.3s ease;    
+}
+.hamburger span:nth-child(1) {
+    top: 0;
+}
+.hamburger span:nth-child(2) {
+    top: 8px;
+}
+.hamburger span:nth-child(3) {
+    top: 16px;
+}
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8.0px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8.0px) rotate(-45deg);
+}
+
+.nav-menus {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.5s ease;
+}
+.nav-menus.active{
+    opacity: 1;
+    pointer-events: auto;
+}
+/* ハンバーガーメニュー終わり */
+
+.nav-menus li {
+    padding: 10px 0;
+}
+
+.fv {
+    margin-bottom: 90px;
+}
+
+.fv-description {
+    font-size: 27px;
+    margin-bottom: 90px;
+}
+
+.fa-magnifying-glass {
+    font-size: 24px;
+}
+ .item {
+    display: flex;
+    gap: 170px;
+    margin-bottom: 75px;
+ }
+ @media (max-width: 786px) {
+    .item {
+        flex-direction: column;
+        gap: 20px
+        ;
+    }
+    
+}
+
+ .content-date {
+    width: 100%;
+    max-width: 170px;
+    font-size: 16px;
+ }
+ .content {
+    display: flex;
+ }
+ .entry-title {
+    font-size: 1.75rem;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    a {
+        color: #111;
+    }
+ }
+.page-move {
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+.page-number {
+    display: inline-block;
+    border: solid 1px #ddd;
+    padding: 8px 18px;
+    margin-right: 6px;
+}
+.page-number-current {
+    display: inline-block;
+    border: solid 1px #ddd;
+    padding: 8px 18px;
+    margin-right: 6px;
+    background-color: #eee;
+}
+
+.page-number-1 {
+    font-weight: 700;
+    color: #111;
+}
+.footer-widget-table {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 70px;
+    font-size: 93%;
+    border-top: solid 1px #e6e6e6;
+    padding-top: 75px;
+    
+}
+@media (max-width: 786px) {
+    .footer-widget-table{
+        flex-direction: column;
+    }      
+}
+
+.footer-widget-side {
+    width: 33%;
+}
+
+.footer-widget-main {
+    display: flex;
+    justify-content: space-between;
+    width: 67%;
+    gap: 40px;
+}
+
+
+/* .footer-widget1-inner {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 20px;
+} */
+.footer-widget1-area {
+    width: 240px;
+}
+
+ .footer-widget2-area ,.footer-widget3-area ,.footer-widget4-area {
+    width: 250px;
+}
+.widget-profile-img {
+    display: inline-block;
+}
+.footer-widget1-area img {
+    width: 100px;
+    border-radius: 50%;
+    
+}
+
+
+.widget-profile-meta {
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: top;
+    padding: 10px 0;  
+    
+}
+
+.widget-profile-name {
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #111;
+    font-size: 110%;
+}
+
+.widget-profile-sns {
+    text-align: center;
+    font-size: 24px;
+}
+.widget-profile-sns a{
+    margin-right: 10px;
+    
+}
+
+.post-data {
+    margin-bottom: 20px;
+}
+
+.footer-widget3-area a {
+    border-bottom: solid 1px #aaa;
+}
+.footer-widget3-area li {
+    margin-bottom: 14px;
+    
+}
+
+.footer-widget4-area a {
+    border-bottom: solid 1px #aaa;
+}
+
+.footer-widget4-area li {
+    margin-bottom: 14px;
+
+}
+.widget4-list {
+    margin-bottom: 40px;
+}
+
+input[type="text"], input[type="email"], input[type="url"], input[type="password"], input[type="search"], textarea
+{
+    font-size: 100%;
+    border: solid 1px #e6e6e6;
+    padding: 0.6rem;
+}
+.site-bottom-table {
+    width: 33%;    
+}
+
+.site-bottom {
+    border-top: solid 1px #e6e6e6;
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 0;
+
+}
+
+.footer-SNS-link ul {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    font-size: 24px;
+}
+
+
+.footer-text {
+    width: 67%;
+    text-align: left;
+}
+
+.footer-text a {
+    color: #111;
+}
+@media (max-width: 786px) {
+
+    .footer-widget-main {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .footer-widget-side {
+        width: 100%;
+    }
+
+    .footer-widget1-area, .footer-widget2-area{
+        width: 100%;
+    }
+    .site-bottom {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
